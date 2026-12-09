@@ -28,10 +28,11 @@ Status: Open to AI Engineering roles
 
 ## Projects
 
+- **Spotter** (Swift, macOS, Claude and OpenAI APIs): https://github.com/THEBLUEFLASH18/Spotter — coding coach that sits on top of your editor and walks you through a practice goal one step at a time; actively developed.
 - **FileCrawler OCR Search** (Python): https://github.com/THEBLUEFLASH18/FileCrawler — extended an open-source keyword crawler with OCR, signature detection, and auto-classification; deployed at USF Health.
 - **Mesura** (React, Vite, Firebase, Stripe, Netlify, Anthropic API): https://mesura.netlify.app/ — size cross-reference app that maps one garment you own into your size at any other store.
 - **Nice View Window Cleaning** (React 19, Vite, Netlify): https://niceviewwindowcleaningllc.com/ — prerendered multi-page client site with per-page JSON-LD, build-time Google reviews, and generated crawler files.
-- **Apsis Solutions Inc** (WordPress, GEO, n8n): https://apsisinc.com/ — GEO build at current role.
+- **Apsis Solutions Inc** (React, TypeScript, JavaScript, HTML, CSS, GEO, n8n): https://apsisinc.com/ — GEO build at current role.
 - **Methodology** (JavaScript, Web Workers): private algorithms and data structures course graded on cost as well as correctness.
 - **AI-Powered RAG Chatbot** (Python, OpenAI API, embeddings, vector search): chunking, embedding, and vector similarity search for source-grounded answers with multi-turn conversation management.
 - **Portfolio_2025** (HTML, JavaScript, Firebase): https://github.com/THEBLUEFLASH18/Portfolio_2025 — this site; Firebase Auth/Firestore chat, GitHub API cards, custom animation class.

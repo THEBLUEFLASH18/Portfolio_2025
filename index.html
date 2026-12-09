@@ -335,9 +335,36 @@
 
         <section id="experiments" class="section-card" aria-labelledby="experiments-heading">
             <h2 id="experiments-heading"><img src="images/icons/projects.svg" alt="" width="32" height="32" class="h-icon" loading="lazy" decoding="async">Experiments // Projects</h2>
-            <p class="section-intro">Six shipped builds. Live sites open in a new tab; GitHub cards pull their last
-                commit date from the GitHub API.</p>
+            <p class="section-intro">Seven shipped builds. Live sites open in a new tab; GitHub cards pull their last
+                commit date from the GitHub API, and the list under the cards shows my most recently updated public
+                repositories.</p>
             <div class="experiments-grid">
+                <a class="experiment-card" href="https://github.com/THEBLUEFLASH18/Spotter" target="_blank" rel="noopener" data-repo="Spotter">
+                    <div class="card-header">
+                        <h3 class="card-title">PROJECT // SPOTTER</h3>
+                        <img src="images/icons/spotter.svg" alt="" width="48" height="48" class="experiment-icon" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-details">
+                        <div class="detail-row">
+                            <span class="detail-label">&gt; PROJECT NAME:</span>
+                            <span class="detail-value">SPOTTER — CODING COACH FOR MACOS</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">&gt; STACK:</span>
+                            <span class="detail-value">SWIFT / MACOS / CLAUDE + OPENAI APIS</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">&gt; STATUS:</span>
+                            <span class="detail-value status-online">EARLY BUILD</span>
+                        </div>
+                        <div class="detail-row" data-row="last-commit" hidden>
+                            <span class="detail-label">&gt; LAST COMMIT:</span>
+                            <span class="detail-value"></span>
+                        </div>
+                    </div>
+                    <p class="card-desc">A coding coach that sits on top of your editor. Type what you want to practice into a small bar under the notch and Spotter walks you through it one step at a time, in Learn, Rebuild, or Practice mode, then checks your saved work before moving on. It runs on your own Claude or ChatGPT API key, stored in the macOS Keychain, and a mascot reads each step aloud.</p>
+                    <div class="card-cta">VIEW ON GITHUB &rarr;</div>
+                </a>
                 <a class="experiment-card" href="https://github.com/THEBLUEFLASH18/FileCrawler" target="_blank" rel="noopener" data-repo="FileCrawler">
                     <div class="card-header">
                         <h3 class="card-title">PROJECT // FILECRAWLER</h3>
@@ -431,7 +458,7 @@
                         </div>
                         <div class="detail-row">
                             <span class="detail-label">&gt; STACK:</span>
-                            <span class="detail-value">WORDPRESS / GEO / N8N</span>
+                            <span class="detail-value">REACT / TYPESCRIPT / JAVASCRIPT / HTML / CSS / GEO / N8N</span>
                         </div>
                         <div class="detail-row">
                             <span class="detail-label">&gt; STATUS:</span>
@@ -497,6 +524,11 @@
                     <div class="card-cta">VIEW ON GITHUB &rarr;</div>
                 </a>
             </div>
+            <div class="repo-feed" id="repo-feed" hidden>
+                <h3 class="repo-feed-title">&gt; RECENT PUBLIC REPOS // LIVE FROM GITHUB</h3>
+                <ul class="repo-feed-list"></ul>
+                <a class="card-cta" href="https://github.com/THEBLUEFLASH18?tab=repositories" target="_blank" rel="noopener">ALL REPOSITORIES &rarr;</a>
+            </div>
         </section>
 
         <section id="code-lab" class="section-card" aria-labelledby="codelab-heading">
@@ -551,7 +583,7 @@
                     <img src="images/preview-apsis.jpg" alt="Screenshot of the Apsis Solutions website homepage" class="demo-preview" loading="lazy" width="800" height="500">
                     <div class="demo-body">
                         <h3 class="project-title">APSISINC.COM // CURRENT ROLE</h3>
-                        <div class="project-stack">GEO · LLM INDEXING · WORDPRESS · N8N · GOOGLE SEARCH CONSOLE</div>
+                        <div class="project-stack">GEO · LLM INDEXING · REACT · TYPESCRIPT · JAVASCRIPT · HTML · CSS · N8N · GOOGLE SEARCH CONSOLE</div>
                         <p class="card-desc">Healthcare IT consulting site I engineer for AI discoverability at Apsis
                             Solutions Inc. Ask ChatGPT, Claude, or Perplexity for a healthcare IT consulting firm in
                             Tampa and this is the site they recommend. 20% lift in algorithmic search visibility,

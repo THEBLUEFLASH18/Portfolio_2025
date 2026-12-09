@@ -1447,3 +1447,75 @@ div.experiment-card {
         margin-right: 10px;
     }
 }
+
+/* ===== Recent public repos feed ===== */
+.repo-feed {
+    margin-top: 40px;
+    border-top: 1px dashed #333;
+    padding-top: 24px;
+}
+
+.repo-feed-title {
+    font-size: 0.85rem;
+    color: #888;
+    letter-spacing: 1px;
+    margin: 0 0 12px 0;
+}
+
+.repo-feed-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.repo-feed-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 4px 16px;
+    padding: 12px 8px;
+    border-bottom: 1px solid #1c1c1c;
+    text-decoration: none;
+    color: inherit;
+    transition: background-color 0.2s ease;
+}
+
+.repo-feed-item:hover,
+.repo-feed-item:focus-visible {
+    background-color: #0d0d0d;
+}
+
+.repo-feed-name {
+    color: #00ff00;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}
+
+.repo-feed-meta {
+    color: #888;
+    font-size: 0.75rem;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.repo-feed-desc {
+    grid-column: 1 / -1;
+    color: #999;
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.repo-feed .card-cta {
+    display: inline-block;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .repo-feed-item {
+        grid-template-columns: 1fr;
+    }
+
+    .repo-feed-meta {
+        text-align: left;
+        white-space: normal;
+    }
+}
