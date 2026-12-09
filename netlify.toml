@@ -4,3 +4,9 @@
 
 [build.environment]
   NODE_VERSION = "20"
+
+# Old resume URL may still be indexed or linked; send it to the current one.
+[[redirects]]
+  from = "/MarcosG_Oct_2026_Resume.pdf"
+  to = "/MarcosG_Dec_2026_Resume.pdf"
+  status = 301

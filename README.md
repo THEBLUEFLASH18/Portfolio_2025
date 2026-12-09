@@ -8,7 +8,7 @@ Portfolio for Marcos Galdamez, AI Engineer (Tampa, FL), with a gated dashboard-s
 - `llms.txt`: plain-text resume summary for AI crawlers (linked in the footer). Update it whenever the resume changes.
 - `robots.txt` / `sitemap.xml`: allow all crawlers (AI bots listed explicitly), disallow `dashboard.html` (also `noindex`).
 - `images/preview-*.jpg`: 800px screenshots of live sites used on project cards. Retake them when those sites change.
-- Resume PDF: `MarcosG_Oct_2026_Resume.pdf`. When replacing it, update the download links in `index.html`, `geo-case-study.html`, `sitemap.xml`, and `llms.txt`.
+- Resume PDF: `MarcosG_Dec_2026_Resume.pdf`. When replacing it, update the download links in `index.html`, `dashboard.html`, `geo-case-study.html`, `sitemap.xml`, and `llms.txt`.
 
 ## What’s here
 - **Static pages**: `index.html` (public landing with auth form) and `dashboard.html` (authenticated view with chat UI). Both share the same layout/sections and load `script.js` as a module.
