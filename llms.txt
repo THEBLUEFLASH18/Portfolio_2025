@@ -20,7 +20,7 @@ Status: Open to AI Engineering roles
 
 ## Experience
 
-- **Apsis Solutions Inc** — AI Engineering Intern (Full-Time), Tampa, FL, May 2026 – Present. GEO web infrastructure, LLM indexing, n8n multi-stage workflows for lead generation, cold outreach, and content aggregation; automated web-scraping pipeline republishing industry articles as resource hubs.
+- **Apsis Solutions Inc** — AI Engineer & ITS Analyst (Full-Time), Tampa, FL, May 2026 – Present. GEO web infrastructure, LLM indexing, n8n multi-stage workflows for lead generation, cold outreach, and content aggregation; automated web-scraping pipeline republishing industry articles as resource hubs.
 - **BHM Healthcare** — Web Management Intern (Part-Time), Tampa, FL, May 2026 – Sep 2026. Rebuilt landing pages in Elementor/WordPress, PageSpeed audits, ZeroRank AI GEO content-gap work, Google Search Console analysis.
 - **USF Health Byrd Alzheimer's Institute** — Administrative Assistant, Automation & Data Systems, Tampa, FL, Aug 2024 – May 2026. Python OCR retrieval and auto-classification system over typed and handwritten PDF/DOCX archives; legacy records reorganization; staff training and documentation.
 - **Avizorca** — Software Engineering Intern, San Pedro Sula, Honduras, Nov 2025 – Jan 2026. React vehicle service acceptance form with complex state, ISO-timestamped JSON payloads to Google Apps Script; 12-item GPS installation checklist.
