@@ -49,10 +49,10 @@ button:hover,.resume:hover { color: var(--green); border-color: var(--green) }
 .nav,.nav-links,.nav-list,.social,.resume,.heading,.actions,footer { display: flex; align-items: center }
 .nav { justify-content: space-between; min-height: 76px }
 .nav a,.actions a,.feature,.more,.brand,.back,.button,.blueprint { text-decoration: none }
-.brand { font: 700 22px/1 var(--mono); letter-spacing: -.055em }
+.brand { display: inline-flex; align-items: center; gap: .45ch; white-space: nowrap; font: 700 22px/1 var(--mono); letter-spacing: -.055em }
 .brand::before,.brand::after { color: var(--green) }
-.brand::before { content: "[ " }
-.brand::after { content: " ]" }
+.brand::before { content: "[" }
+.brand::after { content: "]" }
 .burger-menu { display: none }
 .nav-links { gap: 22px; font-size: 15px; font-weight: 500 }
 .nav-list { gap: 30px; list-style: none; padding: 0; margin-right: 16px; color: var(--ink) }
