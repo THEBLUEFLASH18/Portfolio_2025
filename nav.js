@@ -5,6 +5,7 @@
     const links = document.querySelector('.nav-links');
 
     if (burger && links) {
+        document.documentElement.classList.add("js");
         const setOpen = (open) => {
             burger.classList.toggle('active', open);
             links.classList.toggle('active', open);

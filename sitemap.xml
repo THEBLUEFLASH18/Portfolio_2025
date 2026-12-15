@@ -1,26 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://marcosgaldamezcruz.com/</loc>
-    <lastmod>2026-09-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://marcosgaldamezcruz.com/images/Researcher.png</image:loc>
-      <image:title>Marcos Galdamez, AI Engineer</image:title>
-    </image:image>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://marcosgaldamezcruz.com/geo-case-study.html</loc>
-    <lastmod>2026-09-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://marcosgaldamezcruz.com/apsis-workflow/</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://marcosgaldamezcruz.com/MarcosG_Dec_2026_Resume.pdf</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://marcosgaldamezcruz.com/usf-document-search/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://marcosgaldamezcruz.com/geo-case-study/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://marcosgaldamezcruz.com/Marcos_G_Forward_Deployed_Engineer.pdf</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
 </urlset>

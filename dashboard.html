@@ -1,19 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Messages | Marcos Galdamez Cruz</title>
+    <meta name="theme-color" content="#101412">
     <meta name="robots" content="noindex, nofollow">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="preload" href="fonts/space-mono-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/space-mono-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
-    <title>Comms Dashboard | Marcos Galdamez</title>
 </head>
-
-<body>
+<body data-dashboard>
+    <a class="skip" href="#main">Skip to content</a>
     <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
         <!-- Outline icons: Lucide (ISC). Brand marks: Simple Icons (CC0). -->
         <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
@@ -27,324 +26,49 @@
         <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
     </svg>
     <header class="site-header">
-        <nav class="nav" aria-label="Primary">
-            <a href="index.html" class="nav-brand">
-                <img src="images/logo-mark.webp" alt="" width="200" height="125" class="nav-mark" decoding="async">
-                <span class="nav-brand-text">
-                    <span class="nav-name">MARCOS_GALDAMEZ</span>
-                    <span class="nav-tagline"><span class="nav-dot" aria-hidden="true"></span>AI ENGINEER · TAMPA, FL</span>
-                </span>
-            </a>
-            <button class="burger-menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
-                <span class="code-arrow code-arrow-left">&lt;!--</span>
-                <span class="burger-lock">
-                    <svg class="icon lock-closed" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg>
-                    <svg class="icon lock-open" aria-hidden="true" focusable="false"><use href="#i-lock-open"/></svg>
-                </span>
-                <span class="code-arrow code-arrow-right">--&gt;</span>
-            </button>
+        <nav class="nav wrap" aria-label="Primary">
+            <a class="brand" href="index.html#researcher" aria-label="Marcos Galdamez Cruz, home"><span aria-hidden="true" id="matrix-identity">MGC</span></a>
+            <button class="burger-menu" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
             <div class="nav-links" id="primary-nav">
                 <ul class="nav-list">
-                    <li><a href="index.html#researcher">About</a></li>
+                    <li><a href="index.html#work">Case studies</a></li>
                     <li><a href="index.html#experience">Experience</a></li>
                     <li><a href="index.html#experiments">Projects</a></li>
-                    <li><a href="index.html#code-lab">Code Lab</a></li>
-                    <li><a href="index.html#live-demos">Demos</a></li>
-                    <li><a href="geo-case-study.html">Case Study</a></li>
-                    <li><a href="#comms-uplink" aria-current="true">Comms</a></li>
+                    <li><a href="index.html#comms-uplink">Contact</a></li>
                 </ul>
-                <div class="nav-actions">
-                    <a href="https://github.com/THEBLUEFLASH18" class="nav-icon" target="_blank" rel="me noopener" aria-label="GitHub profile" title="GitHub"><svg class="icon icon-brand" aria-hidden="true" focusable="false"><use href="#i-github"/></svg></a>
-                    <a href="https://www.linkedin.com/in/marcos-galdamez" class="nav-icon" target="_blank" rel="me noopener" aria-label="LinkedIn profile" title="LinkedIn"><svg class="icon icon-brand" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg></a>
-                    <a href="MarcosG_Dec_2026_Resume.pdf" download="Marcos_Galdamez_Resume.pdf" class="nav-cta"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file-down"/></svg>RESUME</a>
-                </div>
+                <a href="https://github.com/THEBLUEFLASH18" aria-label="GitHub" class="social" rel="me"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg></a>
+                <a href="https://www.linkedin.com/in/marcos-galdamez-89127b1ba/" aria-label="LinkedIn" class="social" rel="me"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg></a>
+                <a href="Marcos_G_Forward_Deployed_Engineer.pdf" class="resume" type="application/pdf">Résumé <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file-down"/></svg></a>
             </div>
         </nav>
     </header>
-
-    <main>
-        <div id="researcher" class="section-card" style="border: none;">
-            <!-- Override section card border for this specific look if needed, or keep it as container -->
-            <div class="researcher-title">RESEARCHER // ABOUT <span class="about-me-highlight">ME</span></div>
-            <div class="researcher-card">
-                <div class="researcher-details">
-                    <div class="detail-row">
-                        <span class="detail-label">&gt; NAME:</span>
-                        <span class="detail-value">MARCOS GALDAMEZ</span>
-                    </div>
-                    <div class="detail-row">
-                        <span class="detail-label">&gt; FIELD:</span>
-                        <span class="detail-value">AI ENGINEER // LLM OPTIMIZATION &amp; WORKFLOW AUTOMATION</span>
-                    </div>
-                    <div class="detail-row">
-                        <span class="detail-label">&gt; EDU:</span>
-                        <span class="detail-value">B.S. INFORMATION SCIENCE (WEB DEV TECH) @ USF, 2026</span>
-                    </div>
-                    <div class="detail-row">
-                        <span class="detail-label">&gt; CURRENT:</span>
-                        <span class="detail-value">AI ENGINEER &amp; ITS ANALYST @ APSIS SOLUTIONS INC</span>
-                    </div>
-                    <div class="detail-row">
-                        <span class="detail-label">&gt; LOCATION:</span>
-                        <span class="detail-value">TAMPA, FL // ORIGIN: HONDURAS</span>
-                    </div>
-                    <div class="detail-row">
-                        <span class="detail-label">&gt; BIO:</span>
-                        <span class="detail-value" style="text-transform: none;">
-                            AI Engineer with production experience in LLM optimization and workflow automation. I ship
-                            end-to-end: enterprise n8n automation pipelines for lead generation and outreach, GEO
-                            infrastructure that drove a 20% lift in search and LLM-recommendation visibility, and a
-                            Python OCR retrieval system that cut document search time 60–80%. Fluent across Python,
-                            JavaScript/React, OpenAI API, RAG, and full-stack delivery.
-                        </span>
-                    </div>
-                    <div class="detail-row">
-                        <span class="detail-label">&gt; INTERESTS:</span>
-                        <span class="detail-value">SOCCER, ARDUINO, PROGRAMMING, ELECTRICAL WORK</span>
-                    </div>
-                    <div class="detail-row">
-                        <span class="detail-label">&gt; STRENGTHS:</span>
-                        <span class="detail-value">ADAPTABILITY, CRITICAL THINKING, CREATIVE IMAGINATION,
-                            PROBLEM-SOLVING</span>
-                    </div>
-                    <div class="detail-row">
-                        <span class="detail-label">&gt; TECH STACK:</span>
-                        <span class="detail-value">PYTHON, JAVASCRIPT/TYPESCRIPT, REACT, NODE.JS, OPENAI API, RAG, LANGCHAIN, N8N,
-                            FIREBASE, DOCKER, SQL, GIT</span>
-                    </div>
-                    <div class="detail-row">
-                        <span class="detail-label">&gt; STATUS:</span>
-                        <span class="detail-value">
-                            <span class="status-online">ONLINE // ACTIVE</span>
-                        </span>
-                    </div>
-                </div>
-                <img src="images/researcher-700.webp" alt="Portrait of Marcos Galdamez" width="700" height="658" class="researcher-photo" decoding="async">
-            </div>
-        </div>
-        <div id="experiments" class="section-card">
-            <h2>Experiments</h2>
-            <div class="experiments-grid">
-                <!-- Card 1 -->
-                <a class="experiment-card" href="#" target="_blank">
-                    <div class="card-header">
-                        <span class="card-title">PROJECT // GENESIS</span>
-                        <img src="images/flask.webp" alt="" width="140" height="88" class="experiment-icon" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-details">
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; PROJECT NAME:</span>
-                            <span class="detail-value">GENESIS PROTOCOL</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LANGUAGE:</span>
-                            <span class="detail-value">PYTHON 3.9</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; STATUS:</span>
-                            <span class="detail-value status-online">ONLINE // ACTIVE</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; VERSION:</span>
-                            <span class="detail-value">v1.0.4</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LAST COMMIT:</span>
-                            <span class="detail-value">2025-12-04</span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Card 2 -->
-                <a class="experiment-card" href="#" target="_blank">
-                    <div class="card-header">
-                        <span class="card-title">PROJECT // BREW</span>
-                        <img src="images/flask.webp" alt="" width="140" height="88" class="experiment-icon" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-details">
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; PROJECT NAME:</span>
-                            <span class="detail-value">QUANTUM MIST</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LANGUAGE:</span>
-                            <span class="detail-value">JAVASCRIPT / WEBGL</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; STATUS:</span>
-                            <span class="detail-value status-warning">UNSTABLE</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; VERSION:</span>
-                            <span class="detail-value">0.8.2-alpha</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LAST COMMIT:</span>
-                            <span class="detail-value">2025-11-30</span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Card 3 -->
-                <a class="experiment-card" href="#" target="_blank">
-                    <div class="card-header">
-                        <span class="card-title">PROJECT // ISOTOPE</span>
-                        <img src="images/flask.webp" alt="" width="140" height="88" class="experiment-icon" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-details">
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; PROJECT NAME:</span>
-                            <span class="detail-value">DECAY SIMULATION</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LANGUAGE:</span>
-                            <span class="detail-value">C++</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; STATUS:</span>
-                            <span class="detail-value status-active">RESEARCH</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; VERSION:</span>
-                            <span class="detail-value">v0.1.0</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LAST COMMIT:</span>
-                            <span class="detail-value">2025-11-20</span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Card 4 -->
-                <a class="experiment-card" href="#" target="_blank">
-                    <div class="card-header">
-                        <span class="card-title">PROJECT // PROTOTYPE X</span>
-                        <img src="images/flask.webp" alt="" width="140" height="88" class="experiment-icon" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-details">
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; PROJECT NAME:</span>
-                            <span class="detail-value">UNKNOWN PROTOCOL</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LANGUAGE:</span>
-                            <span class="detail-value">UNKNOWN</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; STATUS:</span>
-                            <span class="detail-value status-online">OFFLINE</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; VERSION:</span>
-                            <span class="detail-value">v0.0.0</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LAST COMMIT:</span>
-                            <span class="detail-value">PENDING</span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Card 5 -->
-                <a class="experiment-card" href="#" target="_blank">
-                    <div class="card-header">
-                        <span class="card-title">PROJECT // PROTOTYPE Y</span>
-                        <img src="images/flask.webp" alt="" width="140" height="88" class="experiment-icon" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-details">
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; PROJECT NAME:</span>
-                            <span class="detail-value">UNKNOWN PROTOCOL</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LANGUAGE:</span>
-                            <span class="detail-value">UNKNOWN</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; STATUS:</span>
-                            <span class="detail-value status-online">OFFLINE</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; VERSION:</span>
-                            <span class="detail-value">v0.0.0</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LAST COMMIT:</span>
-                            <span class="detail-value">PENDING</span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Card 6 -->
-                <a class="experiment-card" href="#" target="_blank">
-                    <div class="card-header">
-                        <span class="card-title">PROJECT // PROTOTYPE Z</span>
-                        <img src="images/flask.webp" alt="" width="140" height="88" class="experiment-icon" loading="lazy" decoding="async">
-                    </div>
-                    <div class="card-details">
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; PROJECT NAME:</span>
-                            <span class="detail-value">UNKNOWN PROTOCOL</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LANGUAGE:</span>
-                            <span class="detail-value">UNKNOWN</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; STATUS:</span>
-                            <span class="detail-value status-online">OFFLINE</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; VERSION:</span>
-                            <span class="detail-value">v0.0.0</span>
-                        </div>
-                        <div class="detail-row">
-                            <span class="detail-label">&gt; LAST COMMIT:</span>
-                            <span class="detail-value">PENDING</span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-        </div>
-
-        <div id="code-lab" class="section-card">
-            <h2>Code Lab</h2>
-
-        </div>
-
-        <div id="live-demos" class="section-card">
-            <h2>Live Demos</h2>
-
-        </div>
-
-        <div id="comms-uplink" class="section-card">
-            <h2>Comms // Uplink</h2>
-            <div class="comms-container">
-
-                <!-- CHAT INTERFACE -->
-                <div id="chat-container">
+    <main id="main" class="wrap">
+        <section id="comms-uplink" class="zone">
+            <h1>Messages</h1>
+            <p id="chat-state" role="status">Checking sign-in…</p>
+            <div id="chat-container" hidden>
                     <div class="chat-header">
-                        <span id="user-display">USER: AUTHENTICATED</span>
-                        <button id="btn-logout" class="text-btn">[DISCONNECT]</button>
+                        <span id="user-display"></span>
+                        <button id="btn-logout" class="text-btn">Sign out</button>
                     </div>
-                    <div class="comms-log" id="comms-log">
+                    <div class="comms-log" role="log" id="comms-log">
                         <!-- Messages will load here -->
                     </div>
                     <div class="comms-input-area">
-                        <input type="text" id="comms-input" placeholder="ENTER MESSAGE..." class="comms-input">
-                        <button id="comms-send-btn" class="comms-send-btn">TRANSMIT</button>
+                        <input type="text" id="comms-input" aria-label="Message" placeholder="Enter a message" class="comms-input">
+                        <button id="comms-send-btn" class="comms-send-btn">Send</button>
                     </div>
                 </div>
-
-            </div>
-        </div>
-
-
-
-
+        </section>
     </main>
+    <footer class="wrap">
+        <span>© 2026 Marcos Galdamez Cruz</span>
+        <a href="https://www.linkedin.com/in/marcos-galdamez-89127b1ba/" rel="me">LinkedIn</a>
+        <a href="https://github.com/THEBLUEFLASH18" rel="me">GitHub</a>
+        <a href="Marcos_G_Forward_Deployed_Engineer.pdf">Résumé (PDF)</a>
+        <a href="llms.txt">Text index</a>
+    </footer>
     <script type="module" src="script.js"></script>
     <script src="nav.js" defer></script>
 </body>
-
 </html>

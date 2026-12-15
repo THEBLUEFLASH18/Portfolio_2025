@@ -1,28 +1,50 @@
-// Netlify build step. Run from the repo root: `node build.mjs`
-// 1. Injects FIREBASE_KEY into comms.js (replaces the placeholder).
-// 2. Inlines styles.css into every HTML page so first paint needs no
-//    extra round trip. Source files stay clean; only the deployed copy changes.
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+// Build from the project root with Node. The source HTML also works as a local reading copy.
+import { cpSync, mkdirSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
 
+const root = fileURLToPath(new URL('.', import.meta.url));
+const output = join(root, 'dist');
+const studies = ['apsis-workflow', 'usf-document-search', 'geo-case-study'];
+const resume = 'Marcos_G_Forward_Deployed_Engineer.pdf';
+const read = (file) => readFileSync(join(root, file), 'utf8');
+const write = (file, data) => writeFileSync(join(output, file), data);
+
+// Only the deployable assets go into dist. In particular, exclude historical résumés.
+rmSync(output, { recursive: true, force: true });
+mkdirSync(output);
+for (const asset of [
+    resume, 'fonts', 'images', 'robots.txt', 'sitemap.xml', 'llms.txt', '_headers',
+    'nav.js', 'matrix.js', 'script.js',
+]) {
+    cpSync(join(root, asset), join(output, asset), { recursive: true });
+}
 const key = process.env.FIREBASE_KEY;
 if (key) {
-    const js = readFileSync('comms.js', 'utf8').replace(/FIREBASE_KEY_PLACEHOLDER/g, key);
-    writeFileSync('comms.js', js);
-    console.log('build: injected FIREBASE_KEY into comms.js');
+    write('comms.js', read('comms.js').replace('"FIREBASE_KEY_PLACEHOLDER"', () => JSON.stringify(key)));
 } else {
-    console.warn('build: FIREBASE_KEY not set, leaving placeholder in comms.js');
+    console.warn('No FIREBASE_KEY supplied. Portfolio available with email contact only.');
+    write('comms.js', 'throw new Error("Chat is not configured");');
 }
 
-const css = readFileSync('styles.css', 'utf8')
-    .replace(/\/\*[\s\S]*?\*\//g, '')          // comments
-    .replace(/\s+/g, ' ')                          // collapse whitespace
-    .replace(/\s*([{}:;,>])\s*/g, '$1')            // trim around punctuation
-    .replace(/;}/g, '}')
-    .trim();
-const linkTag = '<link rel="stylesheet" href="styles.css">';
-for (const file of readdirSync('.').filter((f) => f.endsWith('.html'))) {
-    const html = readFileSync(file, 'utf8');
-    if (!html.includes(linkTag)) continue;
-    writeFileSync(file, html.replace(linkTag, `<style>\n${css}\n</style>`));
-    console.log(`build: inlined styles.css into ${file}`);
+// Inline the shared stylesheet without rewriting CSS selectors. Resolve relative
+// local files against the site root, including when an article has its own directory.
+const css = read('styles.css').replaceAll('url("fonts/', 'url("/fonts/');
+function render(source) {
+    return read(source)
+        .replace('<link rel="stylesheet" href="styles.css">', () => '<style>\n' + css + '\n</style>')
+        .replace(/(href|src)="([^"]+)"/g, (tag, attr, path) => {
+            if (/^(?:[a-z]+:|#|\/)/i.test(path)) return tag;
+            if (/^index\.html(#|$)/.test(path)) path = path.slice('index.html'.length);
+            if (studies.includes(path.replace(/\.html$/, ''))) path = path.replace(/\.html$/, '/');
+            if (attr === 'src' && path.endsWith('.js')) path += '?v=20261215';
+            return attr + '="/' + path + '"';
+        });
 }
+write('index.html', render('index.html').replace('id="chat-demo"', key ? 'id="chat-demo"' : 'id="chat-demo" data-disabled'));
+write('dashboard.html', render('dashboard.html'));
+for (const study of studies) {
+    mkdirSync(join(output, study));
+    write(study + '/index.html', render(study + '.html'));
+}
+console.log('Built home, three articles, résumé, chat page and discovery files in dist.');

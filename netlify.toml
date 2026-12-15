@@ -1,12 +1,35 @@
 [build]
   command = "node build.mjs"
-  publish = "."
+  publish = "dist"
 
 [build.environment]
-  NODE_VERSION = "20"
+  NODE_VERSION = "22"
 
-# Old resume URL may still be indexed or linked; send it to the current one.
+# Directory index pages already have canonical paths.
+[build.processing.html]
+  pretty_urls = false
+
 [[redirects]]
   from = "/MarcosG_Oct_2026_Resume.pdf"
-  to = "/MarcosG_Dec_2026_Resume.pdf"
+  to = "/Marcos_G_Forward_Deployed_Engineer.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/MarcosG_Dec_2026_Resume.pdf"
+  to = "/Marcos_G_Forward_Deployed_Engineer.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/geo-case-study.html"
+  to = "/geo-case-study/"
+  status = 301
+
+[[redirects]]
+  from = "/Loading.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/dashboard"
+  to = "/dashboard.html"
   status = 301

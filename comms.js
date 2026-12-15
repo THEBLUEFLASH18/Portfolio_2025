@@ -24,7 +24,7 @@ import {
 
 
 // Firebase Configuration
-// Production: Netlify 'sed' command replaces "FIREBASE_KEY_PLACEHOLDER" with real env var.
+// Production: The Netlify build replaces "FIREBASE_KEY_PLACEHOLDER" with real env var.
 const firebaseConfig = {
     apiKey: "FIREBASE_KEY_PLACEHOLDER",
     authDomain: "portfolio-messaging-53591.firebaseapp.com",
@@ -44,7 +44,7 @@ const googleProvider = new GoogleAuthProvider();
 
 
 // UI Elements
-const authContainer = document.getElementById('auth-container');
+const chatState = document.getElementById('chat-state');
 const chatContainer = document.getElementById('chat-container');
 const userDisplay = document.getElementById('user-display');
 const commsLog = document.getElementById('comms-log');
@@ -68,27 +68,29 @@ let unsubscribeChat = null;
 // --- AUTH EVENT LISTENERS ---
 
 // Page State Helper
-const isDashboard = window.location.pathname.includes('dashboard.html');
+const isDashboard = document.body.hasAttribute('data-dashboard');
 
 // Auth State Observer
 onAuthStateChanged(auth, (user) => {
     currentUser = user;
+    if (chatContainer) chatContainer.hidden = !user;
+    if (chatState) chatState.hidden = Boolean(user);
 
     if (user) {
         // User is Logged In
         if (!isDashboard) {
             // Redirect to Dashboard if on Index
-            window.location.href = 'dashboard.html';
+            window.location.href = '/dashboard.html';
         } else {
             // We are on Dashboard, Init Chat
-            if (userDisplay) userDisplay.textContent = `USER: ${user.email || 'ANONYMOUS'} // UID: ${user.uid.substring(0, 6)}...`;
+            if (userDisplay) userDisplay.textContent = user.email || 'Signed in';
             loadMessages(user);
         }
     } else {
         // User is Logged Out
         if (isDashboard) {
             // Redirect to Index if on Dashboard
-            window.location.href = 'index.html';
+            window.location.href = '/#comms-uplink';
         }
         // On Index, just show login (which is default in HTML now)
         if (userDisplay) userDisplay.textContent = 'USER: DISCONNECTED';
@@ -181,7 +183,7 @@ async function loadMessages(user) {
         commsLog.scrollTop = commsLog.scrollHeight;
     }, (error) => {
         console.error("Chat Error:", error);
-        // Error handling matches previous logic
+        commsLog.textContent = 'Unable to load messages. Please use email instead.';
     });
 }
 

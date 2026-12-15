@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A lower-cost publishing workflow | Marcos Galdamez Cruz</title>
+    <meta name="theme-color" content="#101412">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="description" content="At Apsis, I proposed a new publishing workflow, secured approval and built the dashboard and automation. Monthly tooling costs fell by about 92%.">
+    <meta name="author" content="Marcos Galdamez Cruz">
+    <link rel="canonical" href="https://marcosgaldamezcruz.com/apsis-workflow/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Marcos Galdamez Cruz">
+    <meta property="og:url" content="https://marcosgaldamezcruz.com/apsis-workflow/">
+    <meta property="og:title" content="A lower-cost publishing workflow | Marcos Galdamez Cruz">
+    <meta property="og:description" content="At Apsis, I proposed a new publishing workflow, secured approval and built the dashboard and automation. Monthly tooling costs fell by about 92%.">
+    <meta property="og:image" content="https://marcosgaldamezcruz.com/images/forward-deployed-2026.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Marcos Galdamez Cruz · Forward deployed engineering · Tampa, Florida">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="A lower-cost publishing workflow | Marcos Galdamez Cruz">
+    <meta name="twitter:description" content="At Apsis, I proposed a new publishing workflow, secured approval and built the dashboard and automation. Monthly tooling costs fell by about 92%.">
+    <meta name="twitter:image" content="https://marcosgaldamezcruz.com/images/forward-deployed-2026.png">
+    <meta property="article:author" content="https://marcosgaldamezcruz.com/">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://marcosgaldamezcruz.com/apsis-workflow/#article",
+  "headline": "A lower-cost publishing workflow",
+  "description": "At Apsis, I proposed a new publishing workflow, secured approval and built the dashboard and automation. Monthly tooling costs fell by about 92%.",
+  "url": "https://marcosgaldamezcruz.com/apsis-workflow/",
+  "inLanguage": "en",
+  "image": "https://marcosgaldamezcruz.com/images/forward-deployed-2026.png",
+  "dateModified": "2026-12-15",
+  "author": {
+    "@id": "https://marcosgaldamezcruz.com/#person",
+    "@type": "Person",
+    "name": "Marcos Galdamez Cruz",
+    "url": "https://marcosgaldamezcruz.com/"
+  },
+  "isPartOf": {
+    "@id": "https://marcosgaldamezcruz.com/#website"
+  },
+  "mainEntityOfPage": "https://marcosgaldamezcruz.com/apsis-workflow/"
+}
+    </script>
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="preload" href="fonts/space-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+        <!-- Outline icons: Lucide (ISC). Brand marks: Simple Icons (CC0). -->
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+        <symbol id="i-lock-open" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></symbol>
+        <symbol id="i-file-down" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></symbol>
+        <symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+        <symbol id="i-chart" viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></symbol>
+        <symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></symbol>
+        <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    </svg>
+    <header class="site-header">
+        <nav class="nav wrap" aria-label="Primary">
+            <a class="brand" href="index.html#researcher" aria-label="Marcos Galdamez Cruz, home"><span aria-hidden="true" id="matrix-identity">MGC</span></a>
+            <button class="burger-menu" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+            <div class="nav-links" id="primary-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html#work">Case studies</a></li>
+                    <li><a href="index.html#experience">Experience</a></li>
+                    <li><a href="index.html#experiments">Projects</a></li>
+                    <li><a href="index.html#comms-uplink">Contact</a></li>
+                </ul>
+                <a href="https://github.com/THEBLUEFLASH18" aria-label="GitHub" class="social" rel="me"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg></a>
+                <a href="https://www.linkedin.com/in/marcos-galdamez-89127b1ba/" aria-label="LinkedIn" class="social" rel="me"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg></a>
+                <a href="Marcos_G_Forward_Deployed_Engineer.pdf" class="resume" type="application/pdf">Résumé <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file-down"/></svg></a>
+            </div>
+        </nav>
+    </header>
+    <main class="wrap" id="main">
+        <article class="study">
+            <a class="back" href="index.html#work">← All case studies</a>
+            <p class="eyebrow">Apsis Solutions Inc</p>
+            <h1>A lower-cost publishing workflow</h1>
+            <p class="lede">At Apsis, I proposed a new publishing workflow, secured approval and built the dashboard and automation. Monthly tooling costs fell by about 92%.</p>
+            <div class="byline">By <a rel="author" href="index.html#researcher">Marcos Galdamez Cruz</a> · Updated <time datetime="2026-12-15">December 15, 2026</time></div>
+            <div class="stack">React · TypeScript · n8n · Blotato</div>
+            <h2>What the team needed</h2>
+            <p>Employees had their own publishing workflows. Leadership needed to queue posts for different people, change the schedule and check performance. I proposed a way to keep those controls while reducing the monthly cost of the tools. Leadership approved the change.</p>
+            <h2>How a post moves through the system</h2>
+            <ol>
+            <li><strong>Prepare the material.</strong> Claude helps edit the copy and ChatGPT creates images. Each employee has a separate workflow.</li>
+            <li><strong>Review the post.</strong> A person approves the material before scheduling. That gives the team a point to catch a poor edit or a mismatched image.</li>
+            <li><strong>Schedule and publish.</strong> I connected the React and TypeScript dashboard to n8n and Blotato so leadership can manage the queue and change timing.</li>
+            <li><strong>Check performance.</strong> The dashboard brings post metrics back to the people planning the next round of work.</li>
+            </ol>
+            <h2>Where I drew the line on automation</h2>
+            <p>Preparing a draft and deciding it is ready to publish are different jobs. The workflow automates the handoff between tools and keeps the final decision with the team. I maintain the individual workflows.</p>
+            <h2>How I calculated the savings</h2>
+            <p>I compared the old and new monthly tooling costs for this publishing workflow. Dividing the difference by the previous cost gives an approximate 92% reduction. This figure excludes staff time and applies only to the tools for this workflow.</p>
+            <div class="next"><p>Next case study</p><a href="usf-document-search.html">Finding the right page in a document archive →</a></div>
+            <a class="button" href="mailto:Marcosgaldamez14@icloud.com">Email Marcos ↗</a>
+        </article>
+    </main>
+    <footer class="wrap">
+        <span>© 2026 Marcos Galdamez Cruz</span>
+        <a href="https://www.linkedin.com/in/marcos-galdamez-89127b1ba/" rel="me">LinkedIn</a>
+        <a href="https://github.com/THEBLUEFLASH18" rel="me">GitHub</a>
+        <a href="Marcos_G_Forward_Deployed_Engineer.pdf">Résumé (PDF)</a>
+        <a href="llms.txt">Text index</a>
+    </footer>
+
+    <script src="nav.js" defer></script>
+</body>
+</html>
